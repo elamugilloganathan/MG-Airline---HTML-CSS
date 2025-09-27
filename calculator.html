@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <style>
+    body {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .c {
+      background-color: black;
+      height: 550px;
+      width: 360px;
+      border: 1px solid;
+      border-radius: 10px;
+      padding: 15px;
+      box-sizing: border-box;
+
+    }
+
+    .display {
+      background: #000;
+      color: black;
+      font-size: 40px;
+      text-align: right;
+      padding: 20px;
+      border: solid 2px black;
+      background: wheat;
+      width: 85%;
+      height: 100px;
+      border-radius: 20px;
+      overflow-x: auto;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    button {
+      background: gray;
+      border: none;
+      border-radius: 50%;
+      font-size: 20px;
+      color: #fff;
+      padding: 20px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: blue;
+    }
+
+    .ac {
+      background: red;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="c">
+    <div class="display" id="display"></div>
+
+    <div class="buttons">
+      <button class="ac" onclick="clearDisplay()">AC</button>
+      <button onclick="appendValue('(')">(</button>
+      <button onclick="appendValue(')')">)</button>
+      <button onclick="appendValue('%')">%</button>
+
+      <button onclick="appendValue('/')">➗</button>
+      <button onclick="appendValue('7')">7</button>
+      <button onclick="appendValue('8')">8</button>
+      <button onclick="appendValue('9')">9</button>
+
+      <button onclick="appendValue('*')">✖</button>
+      <button onclick="appendValue('4')">4</button>
+      <button onclick="appendValue('5')">5</button>
+      <button onclick="appendValue('6')">6</button>
+
+      <button onclick="appendValue('-')">-</button>
+      <button onclick="appendValue('1')">1</button>
+      <button onclick="appendValue('2')">2</button>
+      <button onclick="appendValue('3')">3</button>
+
+      <button onclick="appendValue('+')">+</button>
+      <button onclick="appendValue('0')">0</button>
+      <button onclick="appendValue('.')">.</button>
+      <button class="eq" onclick="calculate()">=</button>
+    </div>
+  </div>
+
+  <script>
+    let display = document.getElementById("display");
+
+    function appendValue(value) {
+      display.innerText += value;
+    }
+
+    function clearDisplay() {
+      display.innerText = "";
+    }
+
+    function calculate() {
+        display.innerText = eval(display.innerText);
+      
+    }
+  </script>
+</body>
+</html>

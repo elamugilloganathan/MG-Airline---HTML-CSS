@@ -1,0 +1,175 @@
+/* :root{
+    --blue:#31326F
+}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.landing{
+    background-image: url('../airlinebg.jpg');
+    font-weight: bolder;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+header a{
+    text-decoration: none;
+    color: var(--blue);
+}
+header{
+    display: flex;
+    padding: 1em;
+    flex-wrap: wrap;
+    row-gap: 1em;
+    padding: 1em;
+}
+#logo{
+    flex: 3;
+    font-size: 1.25em;
+}
+nav
+{
+    flex: 2;
+    display: flex;
+}
+nav a{
+    flex: 1;
+}
+nav a:hover{
+    color: red;
+}
+header button
+{
+    border-radius: 10px;
+    color: var(--blue);
+}
+.maintext{
+    display: flex;
+    flex-direction: column;
+    height: 40vh;
+    justify-content: center;
+    padding: 2em;
+    
+}
+.tagline1{
+    color: rgb(224, 166, 57);
+    font-size: 2.5em;
+    font-weight: bold;
+}
+.tagline2{
+    color: white
+}
+.maintext div{
+    margin-top: 5em;
+}
+header i,nav a i{
+    margin-right: 
+}
+/* Reset & Fonts */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Section Styling */
+.deals-section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.deals-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.deals-section h2 span {
+  color: #0d47a1;
+  cursor: pointer;
+}
+
+/* Grid Layout */
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Card Styling */
+.deal-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.deal-card:hover {
+  transform: scale(1.05);
+}
+
+.deal-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.deal-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  color: #fff;
+}
+
+.deal-info h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.deal-info p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.deal-info span {
+  font-weight: bold;
+  color: #ffcc00;
+  font-size: 14px;
+}
+
+/* Button */
+.view-more {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.view-more button {
+  padding: 10px 30px;
+  border: 2px solid #0d47a1;
+  background: transparent;
+  color: #0d47a1;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-more button:hover {
+  background: #0d47a1;
+  color: #fff;
+}
+ */ */

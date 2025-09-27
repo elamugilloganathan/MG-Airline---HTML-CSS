@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator UI</title>
+<style>
+  body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  .calculator {
+    width: 300px;
+  }
+  .display {
+    background: #111;
+    color: #fff;
+    font-size: 40px;
+    text-align: right;
+    padding: 20px;
+    border: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+  }
+  button {
+    background: #333;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #fff;
+    padding: 20px;
+  }
+  .op { background: #444; }
+  .eq { background: #c58aff; color: #000; }
+  .ac { background: #3b82f6; }
+</style>
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">0</div>
+    <div class="buttons">
+      <button class="ac">AC</button>
+      <button>( )</button>
+      <button>%</button>
+      <button class="op">÷</button>
+
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button class="op">×</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button class="op">−</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button class="op">+</button>
+
+      <button>0</button>
+      <button>.</button>
+      <button>⌫</button>
+      <button class="eq">=</button>
+    </div>
+  </div>
+</body>
+</html>
